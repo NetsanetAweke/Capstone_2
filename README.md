@@ -36,6 +36,15 @@ and Greenville is the #1 store overall
     ## Video demo
  
     ## Link to minute video recoding.
+ [Download the PowerPoint presentation](Emporium_Sales_Territory_Analysis.pptx)
+    
+    
+    
+    
+ 
+    
+    
+    
  
     
  
